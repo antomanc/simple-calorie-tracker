@@ -1,5 +1,8 @@
 # Simple Calorie Tracker
 
+> [!NOTE]
+> **Successor: [Kateki](https://github.com/antomanc/kateki).** This app is no longer developed. Kateki is its native Android successor (Kotlin, Jetpack Compose): log a meal by text, voice, photo or barcode, with values from USDA and Open Food Facts, editable to the gram. Kateki has no release yet; until it does, the APK below still works.
+
 <img src="https://github.com/user-attachments/assets/31b11fdb-5bb3-4e45-9eb4-36a74bd438de" alt="app screenshot" height="400">
 <img src="https://github.com/user-attachments/assets/e50f6aea-4b3b-44b5-aab4-a8ef274b509a" alt="app screenshot" height="400">
 
