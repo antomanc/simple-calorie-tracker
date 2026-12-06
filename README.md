@@ -1,7 +1,15 @@
-# Simple Calorie Tracker
+<p align="center">
+  <a href="https://github.com/antomanc/kateki"><img src="https://github.com/antomanc/kateki/raw/main/docs/images/hero-washi.png" alt="Kateki, the successor of Simple Calorie Tracker: the day screen and an opened meal on two phones" width="720"></a>
+</p>
 
-> [!NOTE]
-> **Successor: [Kateki](https://github.com/antomanc/kateki).** This app is no longer developed. Kateki is its native Android successor (Kotlin, Jetpack Compose): log a meal by text, voice, photo or barcode, with values from USDA and Open Food Facts, editable to the gram. Kateki has no release yet; until it does, the APK below still works.
+> [!IMPORTANT]
+> **This project is succeeded by [Kateki →](https://github.com/antomanc/kateki)**
+>
+> Kateki is an open-source, local-first calorie counter and macro tracker for Android. You log a meal by text, voice, photo or barcode, and calories come from USDA and Open Food Facts, editable to the gram. There is no account.
+>
+> Simple Calorie Tracker is no longer developed. Kateki has no release yet, so until it does, the APK below still works.
+
+# Simple Calorie Tracker
 
 <img src="https://github.com/user-attachments/assets/31b11fdb-5bb3-4e45-9eb4-36a74bd438de" alt="app screenshot" height="400">
 <img src="https://github.com/user-attachments/assets/e50f6aea-4b3b-44b5-aab4-a8ef274b509a" alt="app screenshot" height="400">
